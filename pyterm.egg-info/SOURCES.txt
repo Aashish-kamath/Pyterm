@@ -1,0 +1,11 @@
+README.md
+setup.py
+plugins/__init__.py
+plugins/example_plugin.py
+plugins/git_operations.py
+plugins/network_tools.py
+pyterm.egg-info/PKG-INFO
+pyterm.egg-info/SOURCES.txt
+pyterm.egg-info/dependency_links.txt
+pyterm.egg-info/requires.txt
+pyterm.egg-info/top_level.txt

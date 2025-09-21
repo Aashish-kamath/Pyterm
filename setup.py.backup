@@ -1,0 +1,17 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="pyterm",
+    version="0.1.0",
+    packages=find_packages(),
+    install_requires=[
+        "flask==2.3.3",
+        "psutil==5.9.5",
+        "click==8.1.7",
+        "requests==2.31.0",
+        "pyyaml==6.0.1",
+    ],
+    author="PyTerm Team",
+    description="A Python-based command terminal with AI capabilities",
+    python_requires=">=3.8",
+)
